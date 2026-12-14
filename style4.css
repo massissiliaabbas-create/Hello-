@@ -1,0 +1,34 @@
+
+.container{
+   width: 100px; 
+   height: 50px;
+   background-color: turquoise;
+   color: white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+  
+
+}
+.carre{
+    width: 883px;
+    height: 50px;
+    border: 4px solid brown;
+    padding:10px;
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.partone{
+    justify-content: center;
+}
+
+.partwo{
+    justify-content: space-between;
+}
+.partthree{
+    justify-content: space-around;
+}
+.partfour{
+    justify-content: space-around;
+}
